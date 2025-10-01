@@ -18,6 +18,9 @@
 
 LLM Evaluator 是一个基于 Streamlit 的 硅基流动API 评估工具，专为对比测试该平台下的多个大语言模型而设计。通过直观的界面和强大的 API，帮助开发者和研究人员快速评估模型性能、成本和质量。
 
+<img width="1778" height="954" alt="image" src="https://github.com/user-attachments/assets/1a9a3530-15d5-47aa-9caa-fd7dc4d3f4b3" />
+
+
 **核心优势：**
 - 🚀 并发评估 - 同时测试多个模型，节省时间
 - 💰 成本透明 - 实时计算 Token 使用和 API 费用
