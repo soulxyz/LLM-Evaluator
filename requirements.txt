@@ -1,0 +1,18 @@
+# 基础依赖
+requests>=2.28.0
+
+# 数据处理
+pandas>=1.5.0
+
+# Web 界面
+streamlit>=1.28.0
+
+# 可视化
+plotly>=5.17.0
+
+# Excel 导出
+openpyxl>=3.1.0
+
+# 可选：OpenAI SDK (如果需要使用 OpenAI 兼容的 SDK)
+# openai>=1.0.0
+
